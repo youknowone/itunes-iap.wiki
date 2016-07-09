@@ -12,4 +12,4 @@ You might have an issue where the receipt you get by using `receipt.last_in_app`
             if receipt.expires_date > newest_receipt.expires_date:
                 newest_receipt = receipt
 
-Read [this]() if the use of properties and keys confuses you.
+Read [this](https://github.com/youknowone/itunes-iap/wiki/Things-you-should-know-about-the-lazy-properties-used-in-this-library.) if the use of properties and keys confuses you.
