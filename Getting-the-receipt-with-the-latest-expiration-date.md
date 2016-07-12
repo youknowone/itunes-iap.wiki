@@ -43,7 +43,7 @@ as a dictionary.
         return newest_receipt
 
 
-The code above uses the `_to_datetime()` function from [here](https://github.com/youknowone/itunes-iap/blob/master/itunesiap/receipt.py#L11).` This function loads the string datetime into a Python native datetime object.
+The code above uses the `_to_datetime()` function from [here](https://github.com/youknowone/itunes-iap/blob/master/itunesiap/receipt.py#L11). This function loads the string datetime into a Python native datetime object.
 
 
 Now simply do:
