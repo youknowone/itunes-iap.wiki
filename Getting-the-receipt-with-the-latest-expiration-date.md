@@ -22,7 +22,7 @@ as a dictionary.
         newest_receipt type is dict
         """
         # extracts the newest receipt
-        # from field latest_receipt_info.info
+        # from field latest_receipt_info
         # that field has all the raw receipt as dict
         # code uses library utilities to convert dates
         # into native datetime objects
